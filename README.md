@@ -1,5 +1,5 @@
 ### Cis Labs
 
-**Towards intelligence in every language.**
+**Towards intelligence for everyone.**
 
-[Hugging Face](https://huggingface.co/Cis-Labs) · [GitHub](https://github.com/Cis-Labs-Hub)
+[cislabsai.com](https://cislabsai.com) · [Hugging Face](https://huggingface.co/Cis-Labs) · [GitHub](https://github.com/Cis-Labs-Hub)
